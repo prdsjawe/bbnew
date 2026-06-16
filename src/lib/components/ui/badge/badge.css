@@ -1,0 +1,187 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+@plugin "@tailwindcss/typography";
+
+@layer components {
+	.bdg {
+		@apply inline-flex items-center rounded-full;
+
+		&.bdg-trailing {
+			span.dot,
+			span.icon {
+				@apply order-2;
+			}
+
+			span.label {
+				@apply order-1;
+			}
+		}
+
+		&.bdg-sm {
+			@apply gap-1 px-1.5 py-0.5;
+			@apply text-xs;
+
+			&.bdg-badge {
+				@apply rounded-md;
+			}
+
+			&.bdg-leading:has(span.icon) {
+				@apply gap-0.5 pl-1 pr-1.5;
+			}
+
+			&.bdg-trailing:has(span.icon) {
+				@apply gap-0.5 pl-1.5 pr-1;
+			}
+
+			.dot svg {
+				@apply size-1;
+			}
+
+			.icon svg {
+				@apply size-3;
+			}
+		}
+
+		&.bdg-md {
+			@apply gap-2 px-2 py-0.5;
+			@apply text-sm;
+
+			&.bdg-badge {
+				@apply rounded-md;
+			}
+
+			&.bdg-leading:has(span.icon) {
+				@apply gap-1 pl-1 pr-2.5;
+			}
+
+			&.bdg-trailing:has(span.icon) {
+				@apply gap-1 pl-2.5 pr-1;
+			}
+
+			.dot svg {
+				@apply size-1;
+			}
+
+			.icon svg {
+				@apply size-4;
+			}
+		}
+
+		&.bdg-lg {
+			@apply gap-3 px-3 py-1;
+			@apply text-sm;
+
+			&.bdg-badge {
+				@apply rounded-lg;
+			}
+
+			&.bdg-leading:has(span.icon) {
+				@apply gap-1 pl-2 pr-3;
+			}
+
+			&.bdg-trailing:has(span.icon) {
+				@apply gap-1 pl-3 pr-2;
+			}
+
+			.dot svg {
+				@apply size-1.5;
+			}
+
+			.icon svg {
+				@apply size-4;
+			}
+		}
+
+		&.bdg-pill {
+			@apply rounded-full;
+		}
+
+		&.bdg-primary {
+			@apply border border-blue-200 bg-blue-50 text-blue-500;
+
+			&.bdg-modern {
+				.icon svg,
+				.dot svg {
+					@apply fill-blue-500;
+				}
+			}
+
+			&.bdg-outline {
+				@apply border-blue-500;
+			}
+		}
+
+		&.bdg-secondary {
+			@apply border border-gray-200 bg-gray-50 text-gray-900;
+
+			&.bdg-modern {
+				.icon svg,
+				.dot svg {
+					@apply fill-gray-900;
+				}
+			}
+
+			&.bdg-outline {
+				@apply border-gray-900;
+			}
+		}
+
+		&.bdg-danger {
+			@apply border border-red-200 bg-red-50 text-red-500;
+
+			&.bdg-modern {
+				.icon svg,
+				.dot svg {
+					@apply fill-red-500;
+				}
+			}
+
+			&.bdg-outline {
+				@apply border-red-500;
+			}
+		}
+
+		&.bdg-success {
+			@apply border border-green-200 bg-green-50 text-green-500;
+
+			&.bdg-modern {
+				.icon svg,
+				.dot svg {
+					@apply fill-green-500;
+				}
+			}
+
+			&.bdg-outline {
+				@apply border-green-500;
+			}
+		}
+
+		&.bdg-warning {
+			@apply border border-amber-200 bg-amber-50 text-amber-500;
+
+			&.bdg-modern {
+				.icon svg,
+				.dot svg {
+					@apply fill-amber-500;
+				}
+			}
+
+			&.bdg-outline {
+				@apply border-amber-500;
+			}
+		}
+
+		&.bdg-outline {
+			@apply bg-white;
+		}
+
+		&.bdg-modern {
+			@apply shadow-xs border border-gray-300 bg-white text-gray-900;
+		}
+
+		.icon svg,
+		.dot svg {
+			@apply fill-current;
+		}
+	}
+}

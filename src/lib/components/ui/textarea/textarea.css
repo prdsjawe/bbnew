@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+@plugin "@tailwindcss/typography";
+
+@utility shadow-inner-primary {
+	@apply transition-shadow duration-150 ease-in-out;
+	box-shadow: inset 0 0 0 1px var(--color-blue-500);
+}
+
+@utility shadow-inner-error {
+	@apply transition-shadow duration-150 ease-in-out;
+	box-shadow: inset 0 0 0 1px var(--color-red-500);
+}
+
+@layer components {
+	.form-group {
+		@apply relative flex w-full flex-col gap-1.5;
+
+		label {
+			@apply text-sm font-medium;
+		}
+
+		span.form-helper {
+			@apply text-sm text-gray-400;
+		}
+
+		span.form-error {
+			@apply text-sm text-red-500;
+		}
+	}
+
+	.txa {
+		@apply flex flex-1 items-center text-base;
+		@apply shadow-xs w-full border border-gray-300 transition;
+
+		&:focus-within {
+			@apply shadow-inner-primary border-blue-500;
+		}
+
+		&.txa-error:focus-within {
+			@apply shadow-inner-error border-red-500;
+		}
+
+		&.txa-disabled,
+		&.txa-disabled textarea {
+			@apply cursor-not-allowed select-none;
+			@apply bg-gray-100 text-gray-400;
+		}
+
+		textarea {
+			@apply flex-grow ring-0 focus:ring-0;
+			@apply shadow-none outline-none focus:shadow-none focus:outline-none;
+		}
+
+		&.txa-sm {
+			@apply gap-1 rounded-lg p-2;
+		}
+
+		&.txa-md {
+			@apply rounded-lg p-2.5;
+		}
+
+		&.txa-error {
+			@apply border-[1.5px] border-red-500;
+		}
+	}
+}

@@ -1,0 +1,43 @@
+export enum AdSizes {
+	NONE = '',
+	FACEBOOK = 'FACEBOOK',
+	INSTAGRAM = 'INSTAGRAM',
+	TIKTOK = 'TIKTOK',
+	YOUTUBE = 'YOUTUBE',
+	X = 'X',
+	ATTICUS = 'ATTICUS',
+	AMAZON = 'AMAZON',
+	KICKSTARTER = 'KICKSTARTER',
+	PINTEREST = 'PINTEREST',
+	LINKEDIN = 'LINKEDIN',
+	STORYORIGIN = 'STORYORIGIN',
+	BOOKBUB = 'BOOKBUB',
+	BOOKFUNNEL = 'BOOKFUNNEL',
+	WEB = 'WEB',
+	EMAIL = 'EMAIL',
+	CARD = 'CARD',
+	MORE = 'MORE',
+	CUSTOM_SIZE = 'CUSTOM_SIZE',
+	COVER_CREATOR = 'COVER_CREATOR',
+	THREED_CREATOR = 'THREED_CREATOR'
+}
+
+export const AdSizesList: CustomCreator.AdSize[] = [
+	{ name: 'Facebook', image: '/ad-sizes/facebook.png' },
+	{ name: 'Instagram', image: '/ad-sizes/instagram.png' },
+	{ name: 'TikTok', image: '/ad-sizes/tiktok.png' },
+	{ name: 'YouTube', image: '/ad-sizes/youtube.png' },
+	{ name: 'Atticus', image: '/ad-sizes/atticus.png' },
+	{ name: 'BookBub', image: '/ad-sizes/bookbub.webp' },
+	{ name: 'StoryOrigin', image: '/ad-sizes/storyorigin.png' },
+	{ name: 'BookFunnel', image: '/ad-sizes/bookfunnel.png' },
+	{ name: 'Kickstarter', image: '/ad-sizes/kickstarter.png' },
+	{ name: 'X', image: '/ad-sizes/x.png' },
+	{ name: 'Amazon', image: '/ad-sizes/amazon.png' },
+	{ name: 'Pinterest', image: '/ad-sizes/pinterest.png' },
+	{ name: 'LinkedIn', image: '/ad-sizes/linkedin.png' },
+	{ name: 'Web', image: '/ad-sizes/web.png' },
+	{ name: 'Email', image: '/ad-sizes/email.png' },
+	{ name: 'Card', image: '/ad-sizes/card.png' },
+	{ name: 'More', image: '/ad-sizes/more.png' }
+];

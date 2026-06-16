@@ -1,0 +1,228 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+@plugin "@tailwindcss/typography";
+
+@layer components {
+	.avt {
+		@apply relative inline-flex items-center justify-center;
+		@apply rounded-full border border-gray-300;
+		@apply bg-gray-100 text-gray-500;
+
+		&.avt-profile {
+			@apply border-[3px] border-white shadow;
+		}
+
+		.avt-online {
+			@apply absolute bottom-0 right-0 rounded-full bg-green-500;
+			@apply outline-[1.5px] outline-white;
+		}
+
+		.avt-verified {
+			@apply absolute bottom-0 right-0;
+		}
+
+		.avt-user {
+			@apply fill-gray-500;
+		}
+
+		&.avt-xxs {
+			@apply size-4;
+
+			.avt-user {
+				@apply size-3;
+			}
+
+			span {
+				@apply text-[10px] font-medium;
+			}
+
+			.avt-online {
+				@apply size-1;
+			}
+
+			.avt-verified {
+				@apply size-1;
+			}
+		}
+
+		&.avt-xs {
+			@apply size-6;
+
+			.avt-user {
+				@apply size-4;
+			}
+
+			span {
+				@apply text-xs font-medium;
+			}
+
+			.avt-online {
+				@apply size-1.5;
+			}
+
+			.avt-verified {
+				@apply size-2;
+			}
+		}
+
+		&.avt-sm {
+			@apply size-8;
+
+			.avt-user {
+				@apply size-5;
+			}
+
+			span {
+				@apply text-sm font-medium;
+			}
+
+			.avt-online {
+				@apply size-2;
+			}
+
+			.avt-verified {
+				@apply size-2.5;
+			}
+
+			&.avt-profile {
+				@apply size-18;
+
+				.avt-user {
+					@apply size-8;
+				}
+
+				span {
+					@apply text-2xl font-medium;
+				}
+
+				.avt-online {
+					@apply size-4.5;
+				}
+
+				.avt-verified {
+					@apply size-5;
+				}
+			}
+		}
+
+		&.avt-md {
+			@apply size-10;
+
+			.avt-user {
+				@apply size-6;
+			}
+
+			span {
+				@apply text-base font-medium;
+			}
+
+			.avt-online {
+				@apply size-2.5;
+			}
+
+			.avt-verified {
+				@apply size-3;
+			}
+
+			&.avt-profile {
+				@apply size-24;
+
+				.avt-user {
+					@apply size-12;
+				}
+
+				span {
+					@apply text-4xl font-medium;
+				}
+
+				.avt-online {
+					@apply size-5;
+				}
+
+				.avt-verified {
+					@apply size-6;
+				}
+			}
+		}
+
+		&.avt-lg {
+			@apply size-12;
+
+			.avt-user {
+				@apply size-7;
+			}
+
+			span {
+				@apply text-lg font-medium;
+			}
+
+			.avt-online {
+				@apply size-3;
+			}
+
+			.avt-verified {
+				@apply size-3.5;
+			}
+
+			&.avt-profile {
+				@apply size-40;
+
+				.avt-user {
+					@apply size-16;
+				}
+
+				span {
+					@apply text-5xl font-medium;
+				}
+
+				.avt-online {
+					@apply size-7;
+				}
+
+				.avt-verified {
+					@apply size-8;
+				}
+			}
+		}
+
+		&.avt-xl {
+			@apply size-14;
+
+			.avt-user {
+				@apply size-8;
+			}
+
+			span {
+				@apply text-xl font-medium;
+			}
+
+			.avt-online {
+				@apply size-3.5 outline-2;
+			}
+
+			.avt-verified {
+				@apply size-4;
+			}
+		}
+
+		&.avt-2xl {
+			@apply size-16;
+
+			.avt-user {
+				@apply size-9;
+			}
+
+			span {
+				@apply text-2xl font-medium;
+			}
+
+			.avt-online {
+				@apply size-4 outline-2;
+			}
+
+			.avt-verified {
+				@apply size-4.5;
+			}
+		}
+	}
+}

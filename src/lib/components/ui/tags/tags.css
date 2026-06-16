@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+
+@layer components {
+	.tag {
+		@apply flex items-center justify-center;
+		@apply rounded-md border border-gray-300 bg-white;
+
+		span.left-slot,
+		span.right-slot {
+			@apply flex items-center justify-center;
+		}
+
+		&.tag-sm {
+			@apply py-0.75 px-2 text-xs;
+
+			&:has(span.left-slot) {
+				@apply gap-1 pl-1;
+			}
+
+			&:has(span.right-slot) {
+				@apply gap-1 pr-1;
+			}
+		}
+
+		&.tag-md {
+			@apply px-2.25 py-0.5 text-sm;
+
+			&:has(span.left-slot) {
+				@apply gap-1.25 pl-1.25;
+			}
+
+			&:has(span.right-slot) {
+				@apply gap-1.25 pr-1.25;
+			}
+		}
+
+		&.tag-lg {
+			@apply px-2.5 py-1 text-sm;
+
+			&:has(span.left-slot) {
+				@apply gap-1.75 pl-1.75;
+			}
+
+			&:has(span.right-slot) {
+				@apply gap-1.75 pr-1.75;
+			}
+		}
+	}
+}

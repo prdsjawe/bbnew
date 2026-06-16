@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+
+@layer components {
+	.dropdown-item {
+		button,
+		a {
+			@apply flex items-center justify-between rounded-md px-2.5 py-2 hover:bg-gray-100;
+			@apply w-full min-w-60 cursor-pointer transition-all;
+		}
+	}
+}

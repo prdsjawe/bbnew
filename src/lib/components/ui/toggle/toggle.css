@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+@plugin "@tailwindcss/typography";
+
+@layer components {
+	.tgl-gp {
+		@apply flex cursor-pointer items-start;
+
+		&.tgl-gp-sm {
+			@apply gap-3 text-sm;
+		}
+
+		&.tgl-gp-md {
+			@apply gap-3 text-base;
+		}
+	}
+	.tgl {
+		@apply relative flex cursor-pointer items-center rounded-full bg-gray-200 transition;
+		@apply ring-offset-1 ring-offset-white duration-150 hover:ring-2 hover:ring-blue-500;
+
+		&.toggled {
+			@apply bg-blue-600;
+		}
+
+		.trigger {
+			@apply rounded-full bg-white shadow-sm;
+		}
+
+		&.tgl-sm {
+			@apply h-5 w-9 p-0.5;
+
+			.trigger {
+				@apply size-4 transition-transform;
+
+				&.toggled {
+					@apply translate-x-4;
+				}
+			}
+		}
+
+		&.tgl-md {
+			@apply h-6 w-11 p-0.5;
+
+			.trigger {
+				@apply size-5 transition-transform;
+
+				&.toggled {
+					@apply translate-x-5;
+				}
+			}
+		}
+	}
+}

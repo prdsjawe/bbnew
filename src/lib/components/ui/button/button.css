@@ -1,0 +1,404 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--shadow-btn: inset 0px 1px 1.4px;
+}
+
+@layer components {
+	.btn {
+		@apply relative flex items-center justify-center;
+		@apply cursor-pointer shadow-xs transition-all;
+
+		span.label {
+			@apply flex-1;
+		}
+
+		&.btn-xs {
+			@apply gap-1 rounded-lg px-2.5 py-1;
+			@apply text-xs font-medium;
+
+			&.btn-icon {
+				@apply p-0.5;
+
+				svg {
+					@apply relative size-4 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-1;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-1;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative size-4 fill-current;
+
+				svg {
+					@apply relative size-4 fill-current;
+				}
+			}
+		}
+
+		&.btn-sm {
+			@apply gap-1 rounded-lg px-3 py-1.5;
+			@apply text-sm font-medium;
+
+			&.btn-icon {
+				@apply p-1;
+
+				svg {
+					@apply relative size-5 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-2;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-2;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative size-4 fill-current;
+
+				svg {
+					@apply relative size-4 fill-current;
+				}
+			}
+		}
+
+		&.btn-md {
+			@apply gap-1.5 rounded-lg px-3.5 py-2.5;
+			@apply text-sm font-medium;
+
+			&.btn-icon {
+				@apply p-2;
+
+				svg {
+					@apply relative size-5 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-2.5;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-2.5;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative size-5 fill-current;
+
+				svg {
+					@apply relative size-5 fill-current;
+				}
+			}
+		}
+
+		&.btn-lg {
+			@apply gap-1.5 rounded-lg px-4 py-2.5;
+			@apply text-base font-medium;
+
+			&.btn-icon {
+				@apply p-1;
+
+				svg {
+					@apply relative size-7 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-2.5;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-2.5;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative h-5 w-5 fill-current;
+
+				svg {
+					@apply relative h-5 w-5 fill-current;
+				}
+			}
+		}
+
+		&.btn-xl {
+			@apply gap-1.5 rounded-lg px-4.5 py-3;
+			@apply text-base font-medium;
+
+			&.btn-icon {
+				@apply p-3.5;
+
+				svg {
+					@apply relative size-5 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-3;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-3;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative h-5 w-5 fill-current;
+
+				svg {
+					@apply relative h-5 w-5 fill-current;
+				}
+			}
+		}
+
+		&.btn-2xl {
+			@apply gap-2 rounded-xl px-5.5 py-3.5;
+			@apply text-lg font-medium;
+
+			&.btn-icon {
+				@apply p-4;
+
+				svg {
+					@apply relative size-6 fill-current;
+				}
+			}
+
+			&:has(span.left-icon),
+			&:has(div.left-slot) {
+				@apply pl-3.5;
+			}
+
+			&:has(span.right-icon),
+			&:has(div.right-slot) {
+				@apply pr-3.5;
+			}
+
+			span.left-icon,
+			span.right-icon {
+				@apply relative size-6 fill-current;
+
+				svg {
+					@apply relative size-6 fill-current;
+				}
+			}
+		}
+
+		&.btn-disabled,
+		&.btn-loading {
+			@apply disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-gray-50 disabled:text-gray-300;
+			@apply disabled:hover:border-gray-300 disabled:hover:bg-gray-100 disabled:hover:text-gray-400;
+		}
+
+		&.btn-primary {
+			@apply shadow-btn shadow-white/30;
+			@apply border border-primary-900 bg-primary-800 text-white;
+			@apply hover:bg-primary-900;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply bg-white shadow-xs shadow-black/10;
+				@apply border-primary-600 text-primary-900;
+				@apply hover:border-primary-700 hover:text-primary-900;
+			}
+
+			&.btn-plain {
+				@apply border-white bg-white shadow-none hover:border-gray-100 hover:bg-gray-100;
+				@apply text-primary-900 hover:text-primary-900;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-primary-900 hover:text-primary-900;
+			}
+
+			&.btn-soft {
+				@apply border-primary-500 bg-primary-400 text-primary-900;
+				@apply hover:bg-primary-500 hover:text-primary-900;
+			}
+		}
+
+		&.btn-secondary {
+			@apply shadow-btn shadow-gray-500/50;
+			@apply border border-gray-300 bg-white text-gray-900;
+			@apply hover:bg-gray-100;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply shadow-none;
+				@apply border-gray-300 text-gray-900;
+				@apply hover:border-gray-300;
+			}
+
+			&.btn-soft {
+				@apply border-gray-200 bg-gray-100 text-gray-900;
+				@apply hover:border-gray-300 hover:bg-gray-200 hover:text-gray-900;
+			}
+
+			&.btn-plain {
+				@apply border-white bg-white shadow-none hover:border-gray-100 hover:bg-gray-100;
+				@apply text-gray-900 hover:text-gray-950;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply hover:bg-gray-100;
+				@apply text-gray-900 hover:text-gray-950;
+			}
+		}
+
+		&.btn-danger {
+			@apply shadow-btn shadow-white/30;
+			@apply border border-red-600 bg-red-500 text-white;
+			@apply hover:border-red-700 hover:bg-red-600;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply shadow-xs shadow-black/10;
+				@apply border-red-300 text-red-600;
+				@apply hover:border-red-400 hover:text-red-700;
+			}
+
+			&.btn-soft {
+				@apply border-red-200 bg-red-100 text-red-600;
+				@apply hover:border-red-300 hover:bg-red-200 hover:text-red-700;
+			}
+
+			&.btn-plain {
+				@apply border-white bg-white shadow-none hover:border-gray-100 hover:bg-gray-100;
+				@apply text-red-600 hover:text-red-700;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-red-600 hover:text-red-700;
+			}
+		}
+
+		&.btn-success {
+			@apply shadow-btn shadow-white/30;
+			@apply border border-green-600 bg-green-500 text-white;
+			@apply hover:bg-green-600;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply shadow-xs shadow-black/10;
+				@apply border-green-300 text-green-600;
+				@apply hover:border-green-400 hover:text-green-700;
+			}
+
+			&.btn-soft {
+				@apply border-green-200 bg-green-100 text-green-600;
+				@apply hover:bg-green-200 hover:text-green-700;
+			}
+
+			&.btn-plain {
+				@apply border-white bg-white shadow-none hover:border-gray-100 hover:bg-gray-100;
+				@apply text-green-600 hover:text-green-700;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-green-600 hover:text-green-700;
+			}
+		}
+
+		&.btn-warning {
+			@apply shadow-btn shadow-white/30;
+			@apply border border-amber-600 bg-amber-500 text-white;
+			@apply hover:bg-amber-600;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply shadow-xs shadow-black/10;
+				@apply border-amber-300 text-amber-600;
+				@apply hover:border-amber-400 hover:text-amber-700;
+			}
+
+			&.btn-soft {
+				@apply border-amber-200 bg-amber-100 text-amber-600;
+				@apply hover:bg-amber-100 hover:text-amber-700;
+			}
+
+			&.btn-plain {
+				@apply border-white bg-white shadow-none hover:border-gray-100 hover:bg-gray-100;
+				@apply text-amber-600 hover:text-amber-700;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-amber-600 hover:text-amber-700;
+			}
+		}
+
+		&.btn-accent {
+			@apply shadow-btn shadow-white/30;
+			@apply border border-white bg-transparent text-white;
+			@apply hover:bg-white/10;
+
+			&.btn-flat {
+				@apply shadow-none;
+			}
+
+			&.btn-outline {
+				@apply shadow-xs shadow-black/10;
+				@apply border-white text-white;
+				@apply bg-transparent hover:bg-white/20;
+			}
+
+			&.btn-soft {
+				@apply border-white/20 bg-white/10 text-white;
+				@apply hover:bg-white/20;
+			}
+
+			&.btn-plain {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-white hover:text-white/90;
+			}
+
+			&.btn-ghost {
+				@apply border-transparent bg-transparent shadow-none;
+				@apply text-white hover:bg-white/10;
+			}
+		}
+	}
+}

@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+@import '@bookbrush/theme.css';
+@plugin "@tailwindcss/typography";
+
+@layer components {
+	.rdo-gp {
+		@apply flex cursor-pointer items-start;
+
+		&.rdo-gp-sm {
+			@apply gap-3 text-sm;
+		}
+
+		&.rdo-gp-md {
+			@apply gap-3 text-base;
+		}
+	}
+
+	.rdo-circle {
+		@apply relative mt-0.5 flex cursor-pointer items-center justify-center rounded-full bg-gray-200 transition;
+		@apply ring-offset-1 ring-offset-white duration-150 hover:ring-2 hover:ring-blue-500;
+
+		&.toggled {
+			@apply bg-blue-600;
+		}
+
+		.trigger {
+			@apply bg-white opacity-0;
+
+			&.toggled {
+				@apply opacity-100;
+			}
+		}
+
+		&.rdo-sm {
+			@apply size-4 p-0.5;
+
+			.trigger {
+				@apply size-1.5 rounded-full transition-transform;
+			}
+		}
+
+		&.rdo-md {
+			@apply size-5 p-0.5;
+
+			.trigger {
+				@apply size-2 rounded-full transition-transform;
+			}
+		}
+	}
+
+	.rdo-check {
+		@apply relative mt-0.5 flex cursor-pointer items-center justify-center bg-gray-200 transition;
+		@apply ring-offset-1 ring-offset-white duration-150 hover:ring-2 hover:ring-blue-500;
+
+		&.toggled {
+			@apply bg-blue-600;
+		}
+
+		.trigger {
+			@apply opacity-0;
+
+			&.toggled {
+				@apply opacity-100;
+			}
+		}
+
+		&.rdo-sm {
+			@apply size-4 rounded-sm p-0.5;
+
+			.trigger {
+				@apply size-4 transition-transform;
+			}
+		}
+
+		&.rdo-md {
+			@apply size-5 rounded-md p-0.5;
+
+			.trigger {
+				@apply size-5 transition-transform;
+			}
+		}
+	}
+}
